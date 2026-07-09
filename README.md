@@ -71,7 +71,7 @@ The primary objectives of this project are to:
 
 
 
-### Assessment Methodology
+### Methodology
 
 The security assessment was performed using a structured, read-only methodology consisting of five phases.
 
@@ -196,4 +196,3 @@ The following improvements are recommended before deploying the API in a product
 
 The Employee Management REST API was successfully evaluated using a **read-only security assessment** methodology. The API functions correctly and returns valid JSON responses for all available endpoints. However, the assessment identified several common API security concerns, including unrestricted endpoint access, excessive information exposure, missing authorization controls, absence of rate limiting, and technology disclosure through HTTP headers.
 
-Implementing authentication, authorization, secure response handling, request throttling, input validation, and additional security headers would significantly improve the API's overall security posture and align it with industry-standard API security best practices.
