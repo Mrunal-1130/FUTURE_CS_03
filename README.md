@@ -38,7 +38,6 @@ The primary objectives of this project are to:
 
 | Method | Endpoint | Description |
 |---------|----------|-------------|
-| GET | `/` | Displays API welcome message |
 | GET | `/employees` | Retrieves all employee records |
 | GET | `/departments` | Retrieves the list of available departments |
 
