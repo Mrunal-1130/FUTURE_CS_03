@@ -40,7 +40,6 @@ The primary objectives of this project are to:
 |---------|----------|-------------|
 | GET | `/` | Displays API welcome message |
 | GET | `/employees` | Retrieves all employee records |
-| GET | `/employees/:id` | Retrieves employee information by ID |
 | GET | `/departments` | Retrieves the list of available departments |
 
 
